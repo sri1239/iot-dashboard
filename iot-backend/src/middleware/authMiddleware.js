@@ -20,7 +20,7 @@ exports.verifyToken = (req, res, next) => {
 
 // Middleware to check Admin role
 exports.requireAdmin = (req, res, next) => {
-  if (req.user?.role !== 'admin')
+  if (req.user?.role !== 'Admin')
     return res.status(403).json({ error: 'Forbidden: Admins only' });
 
   next();
